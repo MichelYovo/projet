@@ -1,2 +1,2 @@
 # projet
-pour un debut en html
+Pour un debut en html
